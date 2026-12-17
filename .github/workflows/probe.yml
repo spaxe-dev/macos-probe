@@ -1,0 +1,7 @@
+name: probe
+on: [push]
+jobs:
+  probe:
+    runs-on: macos-latest
+    steps:
+      - run: sw_vers; uname -m; xcodebuild -version; ls -d /Applications/Xcode*.app
